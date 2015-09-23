@@ -52,4 +52,4 @@ Assuming existing environment is Debian Jessie (amd64) running kernel 3.16.
 
   `# sudo depmod -a`
 
-  `# sudo modprobe 8723bs`
+  `# sudo modprobe r8723bs`
