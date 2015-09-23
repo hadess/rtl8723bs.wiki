@@ -12,7 +12,9 @@ Assuming existing environment is Debian Jessie (amd64) running kernel 3.16.
 
 2. Install backports kernel
 
-  `# apt-get update ; apt-get -t jessie-backports install linux-image-amd64`
+  `# apt-get update`
+
+  `# apt-get -t jessie-backports install linux-image-amd64`
 
 3. Reboot the system to run new kernel
 
@@ -20,8 +22,9 @@ Assuming existing environment is Debian Jessie (amd64) running kernel 3.16.
 
 4. Verify kernel version after reboot
 
-  `# uname -r
-  4.1.0-0.bpo.2-amd64`
+  `# uname -r`
+
+  `4.1.0-0.bpo.2-amd64`
 
 ## Make and install the module
 
@@ -31,17 +34,22 @@ Assuming existing environment is Debian Jessie (amd64) running kernel 3.16.
 
 2. Download the module
 
-  `cd /usr/local/src
-  wget https://github.com/hadess/rtl8723bs/archive/master.zip`
+  `# cd /usr/local/src`
+
+  `# wget https://github.com/hadess/rtl8723bs/archive/master.zip`
 
 3. Make the module
 
-  `unzip master
-  cd rtl8723bs-xxx
-  make`
+  `# unzip master`
+
+  `# cd rtl8723bs-xxx`
+
+  `# make`
 
 4. Install the module
 
-  `sudo make install
-  sudo depmod -a
-  sudo modprobe 8723bs`
+  `# sudo make install`
+
+  `# sudo depmod -a`
+
+  `# sudo modprobe 8723bs`
