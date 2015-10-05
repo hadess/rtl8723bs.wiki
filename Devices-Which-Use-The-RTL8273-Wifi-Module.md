@@ -1,4 +1,4 @@
 
 Various devices use this WiFi module:
 
-* Toshiba Click Mini
+* Toshiba Click Mini (driver is unstable on this device in vanilla kernel 4.1, 4.2 and 4.3-rc)
