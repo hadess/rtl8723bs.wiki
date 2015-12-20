@@ -3,3 +3,4 @@ Various devices use this WiFi module:
 
 * Toshiba Click Mini (kernel 4.2 recommended, seems stable)
 * HP Pavilion x2 10-k0XX (unstable)
+* RCA Cambio W101 V2 (Fedora 23_x86_64 Kernel 4.2.x) (stable)
