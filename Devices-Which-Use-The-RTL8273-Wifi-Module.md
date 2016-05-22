@@ -7,3 +7,4 @@ Various devices use this WiFi module:
 * WinBook TW100 (Fedlet 21 kernel 4.3) (unstable)
 * Acer Aspire Switch 10
 * [Minix Neo Z64](http://minix.com.hk/en/products/neo-z64-windows)
+* Lenovo Ideapad 100S (seems stable, tested with kernel 4.4.11 from kernel.org)
