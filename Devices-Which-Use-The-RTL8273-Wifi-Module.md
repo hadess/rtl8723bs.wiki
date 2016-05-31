@@ -9,3 +9,4 @@ Various devices use this WiFi module:
 * [Minix Neo Z64](http://minix.com.hk/en/products/neo-z64-windows)
 * Lenovo Ideapad 100S (seems stable, tested with kernel 4.4.11 from kernel.org)
 * Dell Venue 8 3000
+* Utok i800
