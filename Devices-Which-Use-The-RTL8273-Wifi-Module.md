@@ -10,3 +10,4 @@ Various devices use this WiFi module:
 * Lenovo Ideapad 100S (seems stable, tested with kernel 4.4.11 from kernel.org)
 * Dell Venue 8 3000
 * Utok i800
+* [Nextbook Flexx 10](http://nextbookusa.com/productdetail.php?product_id=26)
