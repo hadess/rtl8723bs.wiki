@@ -12,4 +12,3 @@ Various devices use this WiFi module:
 * Utok i800
 * [Nextbook Flexx 10](http://nextbookusa.com/productdetail.php?product_id=26)
 * [Medion Akoya S2218](http://aldi.medion.com/md99599/uk/)
-* Lark Ultimate 7i WIN
