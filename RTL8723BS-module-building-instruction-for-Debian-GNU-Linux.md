@@ -10,6 +10,8 @@ Assuming existing environment is Debian Jessie (amd64) running kernel 3.16.
 
   `# echo "deb http://http.debian.net/debian jessie-backports main" >> /etc/apt/sources.list`
 
+[NOTE: new debian version is released. Does it serve?]
+
 2. Install backports kernel
 
   `# apt-get update`
