@@ -14,3 +14,4 @@ Various devices use this WiFi module:
 * [Medion Akoya S2218](http://aldi.medion.com/md99599/uk/)
 * Lark Ultimate 7i WIN
 * CHUWI HiBook Pro
+* HP Stream 7
