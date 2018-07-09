@@ -15,3 +15,4 @@ Various devices use this WiFi module:
 * Lark Ultimate 7i WIN
 * CHUWI HiBook Pro
 * HP Stream 7
+* [ASUS Tinker Board](https://www.asus.com/us/Single-Board-Computer/Tinker-Board/)
