@@ -16,3 +16,4 @@ Various devices use this WiFi module:
 * CHUWI HiBook Pro
 * HP Stream 7
 * [ASUS Tinker Board](https://www.asus.com/us/Single-Board-Computer/Tinker-Board/)
+* IRBIS TW36
