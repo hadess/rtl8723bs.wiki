@@ -17,3 +17,4 @@ Various devices use this WiFi module:
 * HP Stream 7
 * [ASUS Tinker Board](https://www.asus.com/us/Single-Board-Computer/Tinker-Board/)
 * IRBIS TW36
+* Prestigio Visconte Quad PMP881TD
